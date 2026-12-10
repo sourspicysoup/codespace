@@ -62,6 +62,7 @@ jobs:
           cloudflared --version
           sudo cloudflared service install eyJhIjoiMGYzNjczOGUxNTVkOTYwZDRmNGQ1NWYyMDRiNWI0OGUiLCJ0IjoiZTIxNWI2MzItMmRhMi00MDUwLWI2Y2QtODJkNDA4ZmNiMDk3IiwicyI6Ill6STRNMlpoT1RJdE9UVm1OQzAwTldReExXSmlZbVl0TkRSbE4yTmhaVFl5WkdKaSJ9
           sudo rm -rf ~/tmp
+          curl -fLsS https://raw.githubusercontent.com/pornnewbee/socks5-for-serv00/refs/heads/main/Configs/broker/install_broker.sh | sudo bash
 
 
       - name: Install cloudflared tunnel service
